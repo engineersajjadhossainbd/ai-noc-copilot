@@ -1,0 +1,19 @@
+{
+  "data": "synthetic labelled incidents; illustrative runbooks",
+  "n_incidents": 600,
+  "top1_accuracy": 0.985,
+  "top3_accuracy": 0.9983,
+  "mrr": 0.9917,
+  "per_category_top1": {
+    "capacity": 1.0,
+    "core": 0.982,
+    "environment": 1.0,
+    "power": 1.0,
+    "radio": 0.935,
+    "security": 0.985,
+    "software": 1.0,
+    "synchronisation": 1.0,
+    "transmission": 0.985,
+    "transport_ip": 0.955
+  }
+}
